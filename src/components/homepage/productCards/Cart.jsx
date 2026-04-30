@@ -90,5 +90,4 @@ const Cart = ({ cart, setCart, selectedProduct, setSelectedProduct }) => {
     </div>
   );
 };
-
 export default Cart;
