@@ -1,6 +1,11 @@
 
 
-Welcome to **Digitool**! This is a modern, responsive, and dynamic web application built to provide a great user experience across all devices.
+🚀 DigiTools Platform
+A modern Digital Tools Buying Website built with React.
+
+Users can explore various AI-powered digital products, view their features, add them to a cart, and manage their purchases in a simple and interactive interface.
+
+The project focuses on component-based design, responsive UI, and interactive cart functionality .
 
 ## 🚀 Overview
 
