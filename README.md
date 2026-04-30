@@ -21,3 +21,5 @@ Under the hood, the project is powered by a solid stack of modern tools:
 - **Tailwind CSS & DaisyUI** for styling and UI components
 - **React Icons** for crisp vector graphics
 - **React Toastify** for elegant notification popups
+
+
