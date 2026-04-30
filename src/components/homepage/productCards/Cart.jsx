@@ -6,10 +6,16 @@ import { FaUser } from "react-icons/fa6";
 const Cart = ({ cart, setCart, selectedProduct, setSelectedProduct }) => {
   const handleDeleteProduct = (deleteProduct) => {
     const updatedProduct = selectedProduct.filter(
-      (selectedPro) => selectedPro.productName != deleteProduct.productName,
+      (selectedPro) => selectedPro.productName !== deleteProduct.productName,
     );
     setSelectedProduct(updatedProduct);
     setCart(cart - 1);
+  };
+
+  
+  const handleCheckout = () => {
+    setSelectedProduct([]);  
+    setCart(0);               
   };
 
   const totalPrice = selectedProduct.reduce(
@@ -69,7 +75,11 @@ const Cart = ({ cart, setCart, selectedProduct, setSelectedProduct }) => {
                   </span>
                 </div>
                 
-                <button className="w-full bg-[#8B3DFF] hover:bg-[#7B39FF] text-white font-semibold py-4 rounded-full transition-all">
+               
+                <button 
+                  onClick={handleCheckout}
+                  className="w-full bg-[#8B3DFF] hover:bg-[#7B39FF] text-white font-semibold py-4 rounded-full transition-all"
+                >
                   Proceed To Checkout
                 </button>
               </div>
